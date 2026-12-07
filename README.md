@@ -91,7 +91,7 @@ only the price source differs, never the candle or chart logic.
 
 ## 🚀 Run it
 
-**You need:** Python 3.11 or newer.
+**You need:** Python 3.11 or newer. On Apple Silicon Macs, use a native arm64 Python, not Anaconda's or Intel Homebrew's. See [SETUP.md](SETUP.md) for the full guide, including the double-click `run.command` launcher for non-technical users.
 
 ```bash
 git clone https://github.com/siarkonyar/market-screenshot-generator.git
